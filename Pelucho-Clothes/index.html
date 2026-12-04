@@ -1,0 +1,64 @@
+<!--Nombre: Dana Aguilar-->
+<!--Asignatura: Programacion y desarrollo de aplicaciones web-->
+
+<!--ENTREGABLE 4 Y 5 -->
+
+<!-- ENTREGABLE 4 -->
+<!--=========================================================-->
+                    <!--Fecha: 04 de Diciembre-->
+<!--=========================================================-->
+ <!DOCTYPE html>
+ <html lang="es">
+<head>
+   <!--Meta datos--> 
+    <meta charset="UTF-8">
+  <meta name="description" content="Desarrollo web de tienda de ropa para perros pelucho">
+  <meta name="author" content="Dana Aguilar">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Ropa para perros pelucho</title>
+
+<!--Enlaces para el tipo de letra-->
+
+<!--ENLACE PARA EL ESTILO, es decir el style.css-->
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<!--=============== INICIO DEL BODY ===============-->
+<body>
+
+<!--Encabezado y barra de navegacion-->
+<header class="site-header" id="inicio-pelucho">
+<!--Aqui va el logo de mi chuzo-->   
+<div class="container header-pelucho">
+      <a href="#inicio" class="logo-pelucho">
+        <img src="img/Logo.jpg" alt="Logo de Pelucho">
+      </a>
+
+      <!--Aqui van las opciones de navegacion--> 
+ <nav class="main-nav" aria-label="Navegación principal">
+      <a class="main-nav__link" href="#inicio">Inicio</a>
+      <a class="main-nav__link" href="#Catálogo">Galería</a>
+      <a class="main-nav__link" href="#contacto">Contacto</a>
+    </nav>
+
+
+    <!-- MODAL para pantallas pequeñas -->
+    <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-principal">
+      <span class="menu-toggle__line"></span>
+      <span class="menu-toggle__line"></span>
+    </button>
+</div>
+</header>
+
+<!-- Menú desplegable móvil. para el modal. -->
+  <nav class="mobile-nav" id="menu-principal" aria-label="Menú móvil" hidden>
+    <a href="#inicio">Inicio</a>
+    <a href="#Catálogo">Galería</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+
+
+</body>
+</html>
