@@ -187,3 +187,78 @@ videoCards.forEach((card) => {
     }
   });
 });
+
+//Catalogo de sueteres pelucho clothes//
+
+const catalogopeluchoclothes= [
+    {
+      id: 1,
+      nombre: "Smoking elegante",
+      categoria: "Razas-medianas",
+      image:"img/Ropa 1.jpg",
+      etiqueta: "Raza-mediana",
+      descripcion: "Elegante smoking para perros medianos, ideal para ocasiones especiales",
+      precio: 250
+    },
+    {
+      id: 2,
+      nombre: "Sueter de borrego",
+      categoria: "Razas-medianas",
+      image:"img/Ropa 2.jpg",
+      etiqueta: "Raza-mediana",
+      descripcion: "Sueter cálido y cómodo para perros medianos, ideal para días fríos.",
+      precio: 300
+    },
+    {
+      id: 3,
+      nombre: "Chaleco de invierno",
+      categoria: "Razas-medianas",
+      image:"img/Ropa 10.jpg",
+      etiqueta: "Raza-mediana",
+      descripcion: "Chaleco cálido y protector para perros medianos, ideal para días fríos.",
+      precio: 200
+    },
+    {
+      id: 4,
+      nombre: "Sueter de lana",
+      categoria: "Razas-medianas",
+      image:"img/Ropa 11.jpg",
+      etiqueta: "Raza-mediana",
+      descripcion: "Sueter cálido y cómodo para perros medianos, ideal para días fríos.",
+      precio: 230
+    },
+    {
+      id: 5,
+      nombre: "Sudadera con capucha",
+      categoria: "Razas-medianas",
+      image:"img/Ropa 17.webp",
+      etiqueta: "Raza-mediana",
+      descripcion: "Sudadera cálida y cómoda para perros medianos, ideal para días fríos.",
+      precio: 250
+    },
+    {
+      id: 6,
+      nombre: "Sueter tejido",
+      categoria: "Razas-medianas",
+      image:"img/Ropa 14.webp",
+      etiqueta: "Raza-mediana",
+      descripcion: "Sueter tejido cálido y cómodo para perros medianos, ideal para días fríos.",
+      precio: 200
+    },
+    {
+      id: 7,
+      nombre: "Limonada de Coco",
+      categoria: "bebidas",
+      etiqueta: "Bebidas",
+      descripcion: "Refrescante limonada natural cremosa preparada al momento.",
+      precio: 60
+    },
+    {
+      id: 8,
+      nombre: "Malteada de Vainilla",
+      categoria: "bebidas",
+      etiqueta: "Bebidas",
+      descripcion: "Helado artesanal batido con crema chantilly.",
+      precio: 85
+    }
+  ];

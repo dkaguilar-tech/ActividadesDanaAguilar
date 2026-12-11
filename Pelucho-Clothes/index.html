@@ -47,12 +47,25 @@
       <a class="main-nav__link" href="#contacto">Contacto</a>
     </nav>
 
+     <!--Icono carrito de compras--> 
+<div class="header-carri"> 
+
+  <button class="cart-trigger" id="cart-trigger" type="button" aria-label="Abrir carro de compras">
+          <i class="fa-solid fa-bag-shopping" aria-hidden="true"></i>
+          <span class="cart-trigger__label">Carrito</span>
+          <span class="cart-trigger__count" id="cart-count">0</span>
+        </button>
+
+
+
+
 
     <!-- MODAL para pantallas pequeñas -->
     <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-principal">
       <span class="menu-toggle__line"></span>
       <span class="menu-toggle__line"></span>
     </button>
+    </div>
 </div>
 </header>
 
@@ -183,6 +196,9 @@
         </button>
       </div>
     <!--===============SECCION PARA EL CARRITO DE COMPRAS===============-->
+<div class="PeluchoClothes-grid" id="PeluchoClothes-grid"></div>
+
+
 
 
     <!--===============SECCION PARA LAS PROMOCIONES, OFERTAS O NOTICIAS===============-->
@@ -202,6 +218,40 @@
 
 
       </main>
+
+<!--=========================IMPORTANTE: CARRO DE COMPRAS ===============================-->
+<div class="cart-peluchoclothes" id="cart-peluchoclothes" hidden></div>
+
+
+  <!-- Panel lateral (drawer) del carrito de compras -->
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Carrito de compras" aria-hidden="true">
+    <div class="cart-peluchoclothes-header">
+      <h3>Tu Pedido</h3>
+      <button class="cart-close" id="cart-close" type="button" aria-label="Cerrar carrito">
+        <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+      </button>
+    </div>
+
+
+    <div class="cart-peluchoclothes-body" id="cart-items">
+      <p class="cart-empty">Tu carrito está vacío. Agrega productos desde el menú.</p>
+    </div>
+
+
+    <div class="cart-peluchoclothes-footer">
+      <div class="cart-total-row">
+        <span>Total</span>
+        <strong id="cart-total">$0 MXN</strong>
+      </div>
+      <div class="cart-peluchoclothes-actions">
+        <button class="btn-secondary" id="cart-clear" type="button">Vaciar</button>
+        <button class="btn-primary" id="cart-checkout" type="button">Finalizar pedido</button>
+      </div>
+    </div>
+  </aside>
+
+
+
 
       <!--===============SECCION DEL FOOTER===============-->
       <footer class="footer-pelucho">
